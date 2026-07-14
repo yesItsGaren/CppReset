@@ -1,5 +1,5 @@
 ---
 triple:          'arm64-apple-darwin'
-binary-path:     '/Users/garen/Projects/CppTutorials/chapter2/Multiple_files_2_8/main'
+binary-path:     '/Users/garen/Projects/CppTutorials/CppReset/chapter2/Multiple_files_2_8/main'
 relocations:     []
 ...
