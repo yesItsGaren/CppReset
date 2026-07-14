@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/garen/Projects/CppTutorials/chapter1/quizchapter1'
+relocations:     []
+...
